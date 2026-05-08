@@ -1,0 +1,10 @@
+{
+  "Name": "Stardew Tourism",
+  "Author": "MyName",
+  "Version": "0.1.0",
+  "Description": "A tiny SMAPI mod scaffold for Stardew Valley 1.6.",
+  "UniqueID": "MyName.StardewTourism",
+  "EntryDll": "StardewTourism.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}

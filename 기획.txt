@@ -1,0 +1,32 @@
+1. SMAPI 빈 모드 프로젝트 생성
+2. 게임 시작 시 콘솔에 로그 출력
+3. 관광 평판 SaveData 저장
+4. 특정 요일에 편지 보내기
+5. 루이스 이벤트 플래그 확인
+6. 관광객 NPC 1명 추가
+7. 관광객 퀘스트 1개 추가
+8. 증류기 아이템 추가
+9. 맥주 3개 → 미숙성 위스키 처리
+10. 오크통 숙성 처리
+
+
+필수:
+- Stardew Valley PC
+- SMAPI
+- .NET SDK
+- VSCode
+- C# Dev Kit
+- Content Patcher
+- Git
+
+추천:
+- Aseprite or Piskel
+- Tiled
+- Stardrop Mod Manager
+
+
+간단한 고정 퀘스트:
+Content Patcher
+
+상태에 따라 바뀌는 퀘스트:
+SMAPI C#

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Version>0.1.0</Version>
+    <AssemblyName>StardewTourism</AssemblyName>
+    <RootNamespace>StardewTourism</RootNamespace>
+    <ModFolderName>StardewTourism</ModFolderName>
+    <EnableModDeploy>true</EnableModDeploy>
+    <GamePath>E:\SteamLibrary\steamapps\common\Stardew Valley</GamePath>
+    <GameModsPath>E:\SteamLibrary\steamapps\common\Stardew Valley\Mods</GameModsPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="manifest.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="assets\**\*.*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <Target Name="EnforceETourismDeployPath" BeforeTargets="BeforeBuild">
+    <Error Condition="'$(GamePath)' != 'E:\SteamLibrary\steamapps\common\Stardew Valley'"
+           Text="StardewTourism must use the E: Stardew Valley install only. Current GamePath: $(GamePath)" />
+    <Error Condition="'$(GameModsPath)' != 'E:\SteamLibrary\steamapps\common\Stardew Valley\Mods'"
+           Text="StardewTourism must deploy to E:\\SteamLibrary\\steamapps\\common\\Stardew Valley\\Mods only. Current GameModsPath: $(GameModsPath)" />
+  </Target>
+</Project>

@@ -1,0 +1,38 @@
+{
+  "Bundles": {
+    "bus_stop": {
+      "Requirements": [
+        {
+          "ProgressKey": "bus_stop_wood",
+          "ItemId": "(O)388",
+          "Target": 300
+        },
+        {
+          "ProgressKey": "bus_stop_stone",
+          "ItemId": "(O)390",
+          "Target": 200
+        },
+        {
+          "ProgressKey": "bus_stop_iron",
+          "ItemId": "(O)335",
+          "Target": 10
+        },
+        {
+          "ProgressKey": "bus_stop_hardwood",
+          "ItemId": "(O)709",
+          "Target": 20
+        },
+        {
+          "ProgressKey": "bus_stop_coffee",
+          "ItemId": "(O)395",
+          "Target": 5
+        },
+        {
+          "ProgressKey": "bus_stop_bread",
+          "ItemId": "(O)216",
+          "Target": 5
+        }
+      ]
+    }
+  }
+}

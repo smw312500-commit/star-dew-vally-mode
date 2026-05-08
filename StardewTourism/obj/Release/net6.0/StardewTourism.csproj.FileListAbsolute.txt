@@ -1,0 +1,9 @@
+E:\PROJECT\star dew\StardewTourism\bin\Release\net6.0\manifest.json
+E:\PROJECT\star dew\StardewTourism\bin\Release\net6.0\StardewTourism.deps.json
+E:\PROJECT\star dew\StardewTourism\bin\Release\net6.0\StardewTourism.dll
+E:\PROJECT\star dew\StardewTourism\obj\Release\net6.0\StardewTourism.csproj.AssemblyReference.cache
+E:\PROJECT\star dew\StardewTourism\obj\Release\net6.0\StardewTourism.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROJECT\star dew\StardewTourism\obj\Release\net6.0\StardewTourism.AssemblyInfoInputs.cache
+E:\PROJECT\star dew\StardewTourism\obj\Release\net6.0\StardewTourism.AssemblyInfo.cs
+E:\PROJECT\star dew\StardewTourism\obj\Release\net6.0\StardewTourism.csproj.CoreCompileInputs.cache
+E:\PROJECT\star dew\StardewTourism\obj\Release\net6.0\StardewTourism.dll

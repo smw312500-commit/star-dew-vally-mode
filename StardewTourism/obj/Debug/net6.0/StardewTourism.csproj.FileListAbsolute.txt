@@ -1,0 +1,13 @@
+E:\PROJECT\star dew\StardewTourism\bin\Debug\net6.0\manifest.json
+E:\PROJECT\star dew\StardewTourism\bin\Debug\net6.0\StardewTourism.deps.json
+E:\PROJECT\star dew\StardewTourism\bin\Debug\net6.0\StardewTourism.dll
+E:\PROJECT\star dew\StardewTourism\obj\Debug\net6.0\StardewTourism.csproj.AssemblyReference.cache
+E:\PROJECT\star dew\StardewTourism\obj\Debug\net6.0\StardewTourism.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROJECT\star dew\StardewTourism\obj\Debug\net6.0\StardewTourism.AssemblyInfoInputs.cache
+E:\PROJECT\star dew\StardewTourism\obj\Debug\net6.0\StardewTourism.AssemblyInfo.cs
+E:\PROJECT\star dew\StardewTourism\obj\Debug\net6.0\StardewTourism.csproj.CoreCompileInputs.cache
+E:\PROJECT\star dew\StardewTourism\obj\Debug\net6.0\StardewTourism.dll
+E:\PROJECT\star dew\StardewTourism\bin\Debug\net6.0\assets\ButtonIcon.png
+E:\PROJECT\star dew\StardewTourism\bin\Debug\net6.0\assets\bundles.json
+E:\PROJECT\star dew\StardewTourism\bin\Debug\net6.0\assets\JunimoNote.png
+E:\PROJECT\star dew\StardewTourism\bin\Debug\net6.0\assets\JunimoNote.ko-KR.png

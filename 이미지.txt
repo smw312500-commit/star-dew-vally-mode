@@ -1,0 +1,5 @@
+Aseprite 유료
+LibreSprite 무료
+Piskel 웹/무료
+GIMP 무료
+Paint.NET 무료

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "d6EppTacbGv1SxQx4RBw7Sxc+KmUU5PAv8I8oyUo9ALsmmXaHY2sTFpyHL8bXMu47zNBSbKSXdXeueaQfa0Aow==",
+  "success": true,
+  "projectFilePath": "E:\\PROJECT\\star dew\\StardewTourism\\StardewTourism.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\smw31\\.nuget\\packages\\pathoschild.stardew.modbuildconfig\\4.4.0\\pathoschild.stardew.modbuildconfig.4.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}
